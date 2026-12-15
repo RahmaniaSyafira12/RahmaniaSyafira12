@@ -4,7 +4,7 @@
 # Hi there, I'm Rahmania Syafira! 👋
 
 <a href="https://github.com/RahmaniaSyafira12">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=D98BB5&center=true&vCenter=true&width=600&lines=Informatics+Student+at+Universitas+Riau;Web+Developer+in+the+Making;Curious+about+Cybersecurity+%26+AI;Turning+ideas+into+small+games+and+projects" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=D98BB5&center=true&vCenter=true&width=600&lines=Informatics+Student+at+Universitas+Riau;Web+Developer+in+the+Making;Turning+ideas+into+small+games+and+projects" alt="Typing SVG" />
 </a>
 
 <br/>
