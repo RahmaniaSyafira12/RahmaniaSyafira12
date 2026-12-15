@@ -23,7 +23,6 @@ I'm an Informatics Engineering student at **Universitas Riau**, Indonesia. I enj
 
 - 🎓 Informatics Engineering student
 - 🌐 Building websites with HTML, CSS, JavaScript, PHP, and MySQL
-- 🔐 Learning cybersecurity from the ground up
 - 🎮 Experimenting with game ideas and computer vision
 - 🌱 Still exploring, not locked into one path yet
 
@@ -43,8 +42,6 @@ I'm an Informatics Engineering student at **Universitas Riau**, Indonesia. I enj
 
 | Project | Description | Tech |
 | :-- | :-- | :-- |
-| 🧺 **Laundry Management System** | Database course project for managing laundry orders and customers | MySQL |
-| 💌 **Wedding Invitation Website** | Final project for Web Design and Programming | PHP, MySQL |
 | 🖐️ **Gesture Catching Game** | A catching game controlled by hand gestures | Python, MediaPipe |
 
 > Check the [repositories](https://github.com/RahmaniaSyafira12?tab=repositories) tab for more.
@@ -53,7 +50,6 @@ I'm an Informatics Engineering student at **Universitas Riau**, Indonesia. I enj
 
 ## 🌸 Currently
 
-- 🔭 Learning cybersecurity (labs, fundamentals, and hands-on practice)
 - 🎯 Building a hand gesture game with MediaPipe
 - 📚 Strengthening my fundamentals in programming and databases
 
