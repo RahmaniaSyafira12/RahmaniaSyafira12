@@ -1,37 +1,30 @@
 name: Generate Snake Animation
 
 on:
-  # Berjalan otomatis setiap 12 jam
   schedule:
-    - cron: "0 */12 * * *" 
-  
-  # Bisa dijalankan manual lewat tab Actions
+    - cron: "0 */12 * * *"
   workflow_dispatch:
-
-  # Berjalan setiap ada push ke branch main
   push:
     branches:
-    - main
+      - main
+
+permissions:
+  contents: write
 
 jobs:
   generate:
-    permissions: 
-      contents: write
     runs-on: ubuntu-latest
     timeout-minutes: 10
-    
     steps:
-      # Generate grafik snake berdasarkan kontribusi akun rahmaniasyafira
-      - name: generate github-contribution-grid-snake.svg
+      - name: Generate snake SVG
         uses: Platane/snk/svg-only@v3
         with:
-          github_user_name: rahmaniasyafira
+          github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-snake.svg
+            dist/github-snake-dark.svg?palette=github-dark
 
-      # Push file hasil render ke branch 'output'
-      - name: push github-contribution-grid-snake.svg to the output branch
+      - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
